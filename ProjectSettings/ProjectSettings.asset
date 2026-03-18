@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 24
-  productGUID: bfe994603d8ea8e4ab77ed2c3d5765e1
+  productGUID: 1897f8367c8281344b2ec4a909dd69ac
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: 22559012_test
+  productName: 260318_22559012_shooting
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -719,10 +719,10 @@ PlayerSettings:
   apiCompatibilityLevel: 6
   activeInputHandler: 0
   windowsGamepadBackendHint: 0
-  cloudProjectId: 5ca5d8e2-3bf3-4a1c-a5fe-66f653494945
+  cloudProjectId: c28e5d9e-d42c-4d13-80b0-951bfaba8f98
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: 22559012_test
+  projectName: 260318_22559012_shooting
   organizationId: lainxel
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
